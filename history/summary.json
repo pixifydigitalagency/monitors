@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.pixify.co.uk.ico",
     "slug": "corporate-website",
     "status": "up",
-    "uptime": "81.50%",
+    "uptime": "81.51%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "50.89%",
+    "uptimeYear": "51.08%",
     "time": 2164,
-    "timeDay": 203,
-    "timeWeek": 153,
-    "timeMonth": 194,
+    "timeDay": 229,
+    "timeWeek": 159,
+    "timeMonth": 186,
     "timeYear": 2730,
     "dailyMinutesDown": {
       "2026-05-06": 62,
@@ -168,7 +168,6 @@
       "2025-12-08": 1440,
       "2025-12-07": 1440,
       "2025-12-06": 1440,
-      "2025-12-05": 1440,
       "2026-05-20": 671,
       "2026-05-19": 1440,
       "2026-05-18": 900,
@@ -215,7 +214,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/edge.pixify.co.uk.ico",
     "slug": "edge-platform",
     "status": "down",
-    "uptime": "63.91%",
+    "uptime": "63.88%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -223,10 +222,11 @@
     "time": 117,
     "timeDay": 36,
     "timeWeek": 39,
-    "timeMonth": 47,
+    "timeMonth": 45,
     "timeYear": 96,
     "dailyMinutesDown": {
-      "2026-12-04": 732,
+      "2026-12-05": 323,
+      "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
@@ -589,8 +589,7 @@
       "2025-12-09": 1440,
       "2025-12-08": 1440,
       "2025-12-07": 1440,
-      "2025-12-06": 1440,
-      "2025-12-05": 1440
+      "2025-12-06": 1440
     }
   },
   {
@@ -599,7 +598,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.senditure.co.uk.ico",
     "slug": "senditure-email-marketing",
     "status": "down",
-    "uptime": "69.60%",
+    "uptime": "69.58%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -610,7 +609,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-04": 732,
+      "2026-12-05": 323,
+      "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
@@ -973,8 +973,7 @@
       "2025-12-09": 1440,
       "2025-12-08": 1440,
       "2025-12-07": 1440,
-      "2025-12-06": 1440,
-      "2025-12-05": 1440
+      "2025-12-06": 1440
     }
   },
   {
@@ -987,10 +986,10 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "50.88%",
-    "time": 1937,
-    "timeDay": 95,
-    "timeWeek": 101,
+    "uptimeYear": "51.07%",
+    "time": 1938,
+    "timeDay": 105,
+    "timeWeek": 108,
     "timeMonth": 114,
     "timeYear": 2485,
     "dailyMinutesDown": {
@@ -1146,7 +1145,6 @@
       "2025-12-08": 1440,
       "2025-12-07": 1440,
       "2025-12-06": 1440,
-      "2025-12-05": 1440,
       "2026-05-20": 672,
       "2026-05-19": 1440,
       "2026-05-18": 899,
